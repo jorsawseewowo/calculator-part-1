@@ -20,11 +20,12 @@ body {
     border-radius: 5px;
     box-shadow: 0 4px 8px 0 black, 0 6px 20px 0 black;
 }
-
+#result{
+    height: 120px;
+}
 #keyboard {
     height: 400px;
 }
-
 .operator,
 .number,
 .empty {
@@ -38,11 +39,58 @@ body {
     font-size: 15px;
     cursor: pointer;
 }
-
+.number, .empty{
+    background-color: silver;
+}
+.number, .operator{
+    cursor: pointer;
+}
 .operator:active,
 .number:active {
     font-size: 13px;
 }
-.operator:focus, .number:focus, .empty:focus{
+
+.operator:focus,
+.number:focus,
+.empty:focus {
     outline: 0;
+}
+#history{
+    text-align: right;
+    height: 20px;
+    margin: 0 20px;
+    padding-top: 20px;
+    font-size: 15px;
+    color: gray;
+}
+#output{
+    text-align: right;
+    height: 60px;
+    margin: 10px 20px;
+    font-size: 30px;
+}
+button:nth-child(4){
+    font-size: 20px;
+    background-image: url("https://th.bing.com/th/id/OSK.0c07d18e2f454e32f39bd14a663066b4?w=160&h=238&c=7&rs=1&qlt=80&o=6&dpr=1.5&pid=SANGAM");
+    background-size: cover;
+}
+button:nth-child(8){
+    font-size: 20px;
+    background-image: url("https://th.bing.com/th/id/OSK.cfd33e3e7f78f6dec659c282343c892e?w=160&h=238&c=7&rs=1&qlt=80&o=6&dpr=1.5&pid=SANGAM");
+    background-size: cover;
+}
+button:nth-child(12){
+    font-size: 20px;
+    background-image: url("https://th.bing.com/th/id/OSK.22c554fdf62775f70a38c87bd6126f15?w=160&h=238&c=7&rs=1&qlt=80&o=6&dpr=1.5&pid=SANGAM");
+    background-size: cover;
+}
+button:nth-child(16){
+    font-size: 20px;
+    background-image: url("https://th.bing.com/th/id/OSK.e3563095cba717186c8decc2bbf74c56?w=160&h=238&c=7&rs=1&qlt=80&o=6&dpr=1.5&pid=SANGAM");
+    background-size: cover;
+}
+button:nth-child(20){
+    font-size: 20px;
+    background-image: url("https://th.bing.com/th/id/OSK.683e2ea2f7a3abf510ac973c1d637163?w=160&h=238&c=7&rs=1&qlt=80&o=6&dpr=1.5&pid=SANGAM");
+    background-size: cover;
 }
