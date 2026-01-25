@@ -1,15 +1,58 @@
+function getBalanceValue() {
+    const balanceText = document.getElementById("balance").innerText;
+    return parseInt(balanceText.replace(/\D/g, '')) || 0;
+}
+
+function showMessage(msg) {
+    document.getElementById("message").innerText = msg;
+}
+
+function clearMessage() {
+    document.getElementById("message").innerText = "";
+}
+
 function credit() {
-    var entered_amount_e1 = document.getElementById("amount").value;
-    var current_balance_e1 = document.getElementById("balance");
-    var currentBalance = parseInt(current_balance_e1.innerText.replace(/\D/g, '')) || 0;
-    var account_balance = currentBalance + parseInt(entered_amount_e1);
-    current_balance_e1.innerHTML = "Your Account Balance is : Rs." + account_balance;
+    const amountInput = document.getElementById("amount").value;
+    const balanceEl = document.getElementById("balance");
+
+    if (amountInput === "") {
+        showMessage("Please enter amount.");
+        return;
+    }
+
+    const amount = parseInt(amountInput);
+    if (isNaN(amount) || amount <= 0) {
+        showMessage("Please enter amount greater than 0");
+        return;
+    }
+
+    const newBalance = getBalanceValue() + amount;
+    balanceEl.innerHTML = "Your Account Balance is : Rs." + newBalance;
+    clearMessage();
 }
 
 function debit() {
-    var entered_amount_e1 = document.getElementById("amount").value;
-    var current_balance_e1 = document.getElementById("balance");
-    var currentBalance = parseInt(current_balance_e1.innerText.replace(/\D/g, '')) || 0;
-    var account_balance = currentBalance - parseInt(entered_amount_e1);
-    current_balance_e1.innerHTML = "Your Account Balance is : Rs." + account_balance;
+    const amountInput = document.getElementById("amount").value;
+    const balanceEl = document.getElementById("balance");
+
+    if (amountInput === "") {
+        showMessage("Please enter amount.");
+        return;
+    }
+
+    const amount = parseInt(amountInput);
+    if (isNaN(amount) || amount <= 0) {
+        showMessage("Please enter amount greater than 0");
+        return;
+    }
+
+    const currentBalance = getBalanceValue();
+    if (amount > currentBalance) {
+        showMessage("You don't have balance. Please enter lesser amount.");
+        return;
+    }
+
+    const newBalance = currentBalance - amount;
+    balanceEl.innerHTML = "Your Account Balance is : Rs." + newBalance;
+    clearMessage();
 }

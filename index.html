@@ -8,11 +8,17 @@
 
 <body>
     <div class="container">
-        <h2>Super Awesome Bank</h2> <input type="number" id="amount" placeholder="Enter Transaction Amount"> <br> <input
-            type="text" id="accountName" placeholder="Enter Your Account Name"> <br> <input type="password"
-            id="password" placeholder="Your Password"> <br> <button onclick="credit()">Credit</button> <button
-            onclick="debit()">Debit</button>
+        <h2>Super Awesome Bank</h2>
+        <input type="number" id="amount" placeholder="Enter Transaction Amount">
+        <br>
+        <input type="text" id="accountName" placeholder="Enter Your Account Name">
+        <br>
+        <input type="password" id="password" placeholder="Your Password">
+        <br>
+        <button onclick="credit()">Credit</button>
+        <button onclick="debit()">Debit</button>
         <p id="balance">Your Account Balance is : Rs.0</p>
+        <p id="message" class="message"></p>
     </div>
     <script src="script.js"></script>
 </body>
