@@ -1,21 +1,20 @@
 <html>
+
 <head>
     <meta charset="UTF-8">
-    <title>Incredible bank app</title>
+    <title>Incredible Bank App</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div class="container">
-        <h2>Super Awesome Bank</h2>
-        <input type="number" placeholder="Enter Transaction Amount">
-        <br>
-        <input type="text" placeholder="Enter Your Account Name">
-        <br>
-        <input type="password" placeholder="Your Password">
-        <br>
-        <button>Credit</button>
-        <button>Debit</button>
-        <p>Your Account Balance is : Rs.0</p>
+        <h2>Super Awesome Bank</h2> <input type="number" id="amount" placeholder="Enter Transaction Amount"> <br> <input
+            type="text" id="accountName" placeholder="Enter Your Account Name"> <br> <input type="password"
+            id="password" placeholder="Your Password"> <br> <button onclick="credit()">Credit</button> <button
+            onclick="debit()">Debit</button>
+        <p id="balance">Your Account Balance is : Rs.0</p>
     </div>
+    <script src="script.js"></script>
 </body>
+
 </html>
